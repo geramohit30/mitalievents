@@ -1,0 +1,325 @@
+/**************************/
+/* KUNDLI MATCHING PAGE */
+/**************************/
+
+.section-kundli {
+  background-color: #fdf2e9;
+  padding: 4.8rem 0 9.6rem 0;
+}
+
+.kundli-description {
+  font-size: 2rem;
+  line-height: 1.6;
+  margin-bottom: 4.8rem;
+  text-align: center;
+  color: #555;
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.kundli-form-container {
+  max-width: 100rem;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 4.8rem;
+  margin-bottom: 4.8rem;
+}
+
+.kundli-form {
+  width: 100%;
+}
+
+.form-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4.8rem;
+  margin-bottom: 4.8rem;
+}
+
+.form-section {
+  background-color: #f8f9fa;
+  padding: 3.2rem;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  font-size: 2.4rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 2.4rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 2px solid #e67e22;
+}
+
+.section-title ion-icon {
+  font-size: 2.8rem;
+  color: #e67e22;
+}
+
+.form-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.6rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.form-group label {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input,
+.form-group select {
+  padding: 1.2rem;
+  border: 2px solid #e9ecef;
+  border-radius: 6px;
+  font-size: 1.6rem;
+  font-family: inherit;
+  transition: all 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #e67e22;
+  box-shadow: 0 0 0 3px rgba(230, 126, 34, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #adb5bd;
+}
+
+.form-actions {
+  text-align: center;
+  margin-top: 3.2rem;
+}
+
+.btn--kundli {
+  background-color: #e67e22;
+  color: #fff;
+  padding: 1.6rem 3.2rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.btn--kundli:hover {
+  background-color: #cf711f;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(230, 126, 34, 0.3);
+}
+
+.btn--kundli ion-icon {
+  font-size: 2rem;
+}
+
+/* Results Section */
+.results-section {
+  max-width: 100rem;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 4.8rem;
+  margin-bottom: 4.8rem;
+}
+
+.results-header {
+  text-align: center;
+  margin-bottom: 3.2rem;
+}
+
+.results-content {
+  background-color: #f8f9fa;
+  padding: 3.2rem;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+/* Loading Section */
+.loading-section {
+  max-width: 100rem;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 4.8rem;
+  margin-bottom: 4.8rem;
+  text-align: center;
+}
+
+.loading-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.loading-icon {
+  font-size: 6rem;
+  color: #e67e22;
+  animation: spin 2s linear infinite;
+}
+
+.loading-content p {
+  font-size: 2rem;
+  color: #333;
+  margin: 0;
+}
+
+.loading-subtitle {
+  font-size: 1.6rem;
+  color: #666;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Features Section */
+.section-features {
+  background-color: #fff;
+  padding: 9.6rem 0;
+}
+
+.section-features .heading-secondary {
+  text-align: center;
+  margin-bottom: 6.4rem;
+}
+
+.section-features .grid--3-cols {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.section-features .feature {
+  text-align: center;
+  padding: 2.4rem;
+}
+
+.section-features .feature-icon {
+  font-size: 4.8rem;
+  color: #e67e22;
+  margin-bottom: 2.4rem;
+}
+
+.section-features .feature-title {
+  font-size: 2.4rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1.6rem;
+}
+
+.section-features .feature-text {
+  font-size: 1.8rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 84em) {
+  .form-sections {
+    gap: 3.2rem;
+  }
+  
+  .form-section {
+    padding: 2.4rem;
+  }
+}
+
+@media (max-width: 75em) {
+  .kundli-form-container {
+    padding: 3.2rem;
+  }
+  
+  .form-sections {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 59em) {
+  .section-kundli {
+    padding: 3.2rem 0 6.4rem 0;
+  }
+  
+  .kundli-form-container {
+    padding: 2.4rem;
+    margin-bottom: 3.2rem;
+  }
+  
+  .form-section {
+    padding: 2rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .section-title ion-icon {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 44em) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .btn--kundli {
+    padding: 1.4rem 2.4rem;
+    font-size: 1.6rem;
+  }
+  
+  .section-features .grid--3-cols {
+    grid-template-columns: 1fr;
+    gap: 3.2rem;
+  }
+}
+
+@media (max-width: 34em) {
+  .kundli-form-container {
+    padding: 1.6rem;
+  }
+  
+  .form-section {
+    padding: 1.6rem;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+  }
+  
+  .kundli-description {
+    font-size: 1.6rem;
+  }
+}
